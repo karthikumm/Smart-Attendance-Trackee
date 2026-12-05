@@ -51,7 +51,7 @@ Through this project, I gained practical experience in Python programming, debug
 
 **SNEHASHISH**
 
-**MAYANK KUMAR**\
+**MAYANK KUMAR**
 
 
 
