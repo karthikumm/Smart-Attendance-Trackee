@@ -1,4 +1,5 @@
 #  Python Capstone Project 🐍
+<img width="1672" height="941" alt="5290128f-b05d-4eae-9c4e-21f95d12546e" src="https://github.com/user-attachments/assets/7c2632b2-7d73-4038-9854-40e0a83dfe26" />
 
 ## 📌 Project Description
 
