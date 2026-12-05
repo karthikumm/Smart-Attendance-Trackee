@@ -1,1 +1,18 @@
+import csv
+import matplotlib.pyplot as plt
+import pandas as pd
+namelist = list()
+courselist = list()
+attendancelist = list()
+dict1 = {"Name":namelist , "Course":courselist , "Attendance":attendancelist}
 
+
+class Student:
+    def __init__(self, name, course , attendance):
+        self.name = name
+        self.course = course
+        self.attendance = attendance
+
+    def data(self):
+        namelist.append(self.name)
+        courselist.append(self.course)
