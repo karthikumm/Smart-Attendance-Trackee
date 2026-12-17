@@ -61,4 +61,4 @@ Through this project, I gained practical experience in Python programming, debug
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+⭐ If you find this project useful, feel free to explore the repositoryy!
